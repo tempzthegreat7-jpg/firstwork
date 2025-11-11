@@ -64,7 +64,7 @@ function submitToStorage(fullName, className, time) {
   setTimeout(() => {
     submissionResult.style.color = "green";
     submissionResult.innerText = "Successfully Signed In!";
-  }, Math.floor(Math.random() * 4000));
+  }, Math.floor(Math.random() * 6000));
 }
 
 function checkIfNameExists(name) {

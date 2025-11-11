@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signed-In</title>
+    <link rel="stylesheet" href="signin-style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h2 class="title">Livingspring Attendance Register</h2>
+      <select id="filter-class" class="field">
+        <option value="all" selected>All</option>
+        <option value="JSS1">JSS1</option>
+        <option value="JSS2">JSS2</option>
+        <option value="JSS3">JSS3</option>
+        <option value="SS1">SS1</option>
+        <option value="SS2">SS2</option>
+        <option value="SS3">SS3</option>
+        <option value="Staff">Staff</option>
+      </select>
+
+      <input
+        type="search"
+        name=""
+        id="filter-name"
+        placeholder="Search for name..."
+      />
+    </div>
+
+    <a href="index.html">Go Back to Sign-in Page</a>
+    <h2 id="count">All(<span id="value"></span>)</h2>
+    <h2 class="isEmpty"></h2>
+    <div class="display-names"></div>
+  </body>
+  <script src="signin-script.js"></script>
+</html>

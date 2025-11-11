@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attendance Register</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="title">Livingspring Attendance Register</h1>
+    <div class="form-container">
+      <p>Fill in the following, please!</p>
+      <div class="inputs">
+        <label for="name-field">Name (in full)</label>
+        <input
+          type="text"
+          placeholder="Enter Name in Full"
+          id="name-field"
+          class="field"
+        />
+        <label for="class-input">Class</label>
+        <select id="class-input" class="field">
+          <option value="JSS1" selected>JSS1</option>
+          <option value="JSS2">JSS2</option>
+          <option value="JSS3">JSS3</option>
+          <option value="SS1">SS1</option>
+          <option value="SS2">SS2</option>
+          <option value="SS3">SS3</option>
+          <option value="Staff">Staff</option>
+        </select>
+
+        <button id="sign-in">Check-In</button>
+      </div>
+      <span class="result" id="result"></span>
+    </div>
+    <a href="signed-in.html">View People signed in</a>
+    <p>Created By: Somachi Odunze</p>
+  </body>
+  <script src="script.js"></script>
+</html>

@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background: #eeeeee;
+}
+
+.title {
+  color: #1ec9fd;
+  text-align: center;
+  font-size: 1.7rem;
+  margin: 20px;
+}
+
+p {
+  text-align: center;
+  font-size: 15px;
+  color: #aaaaaa;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 30%;
+  border-radius: 5px;
+  margin: auto;
+  background: #ffffff;
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.form-container p {
+  font-weight: 600;
+  font-size: 18px;
+  color: #aaaaaa;
+  margin: 20px;
+}
+
+.form-container .inputs {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-container .inputs label {
+  color: #333333;
+  font-size: 14px;
+}
+
+.form-container .inputs .field {
+  padding: 10px;
+  border: none;
+  border-bottom: 1px solid #333333;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.form-container .inputs .field:hover,
+:focus {
+  background: #eeeeee;
+}
+
+.form-container .inputs button {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  background: #1ec9fd;
+  color: #ffffff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin: 10px;
+}
+
+.form-container .inputs button:hover {
+  opacity: 0.8;
+}
+
+.form-container .inputs button:active {
+  opacity: 0.5;
+}
+
+.form-container .result {
+  color: #1ec9fd;
+}
+
+a {
+  display: block;
+  text-align: center;
+  margin: 10px;
+  color: #1ec9fd;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 768px) {
+  .form-container {
+    width: 70%;
+    height: 70vh;
+  }
+}
